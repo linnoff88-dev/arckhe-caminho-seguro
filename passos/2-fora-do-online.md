@@ -10,7 +10,7 @@ comida e remêÂ©dio?
       e os cêÂ³digos de recuperaêÂ§êÂ£o das contas importantes guardados num envelope em lugar seguro (nunca as senhas).
 - [ ] **InformaêÂ§êÂ£o offline:** mapa da cidade impresso ou baixado no celular; rotas atêÂ© a casa de parentes; um guia de
       primeiros socorros impresso. Para ir alêÂ©m (Wikipedia e IA no seu computador, sem internet), veja o kit
-      [sobreviver-ia](https://linnoff88-dev.github.io/
+      [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 - [ ] **Comida e remêÂ©dio para 14 dias** em casa (passo 1) e um jeito de cozinhar sem luz ([1b](1b-cozinhar-sem-luz.md)): no dia da pane, vocêÂª nêÂ£o precisa do app nem do cartêÂ£o.
 - [ ] **Energia:** carregador portêÂ¡til, pilhas, e se puder, um painel solar pequeno ou carregador de carro.
 - [ ] **Combinar com a famêÂ­lia** como se falar se o celular cair (passo 4).

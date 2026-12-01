@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![caminho-seguro](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![caminho-seguro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 
 ## What it is
 
@@ -11,7 +11,7 @@ The safe path is a free ARCKHÉ guide for you and your family to get through the
 **The world will face disruptions often, and those who prepare will get through them with their families safe.**  
 Caminho Seguro is a free ARCKHÉ kit with 5 steps to get through the coming years of instability: extreme weather (a very strong El Niê±o, floods, tornadoes, heat), digital attacks, conflicts, and work changing with robots and AI.
 
-ðŸ“– Guide: **https://linnoff88-dev.github.io/
+ðŸ“– Guide: **https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 
 ðŸŽ¬ Video (lives10): https://www.youtube.com/watch?v=Sp28Yi-zKU4 Â· Short: https://youtube.com/shorts/JrROTl6skg8
 
@@ -38,7 +38,7 @@ The best ready-made free official manuals (72 hours, 10 days to a month, without
 ## Your plan in 1 minute
 
 ```bash
-git clone https://github.com/linnoff88-dev/caminho-seguro && cd caminho-seguro
+git clone https://github.com/linnoff88-dev/arckhe-caminho-seguro && cd caminho-seguro
 python3 caminho.py            # answers 7 questions and saves meu-plano.md
 ```
 
@@ -53,23 +53,23 @@ Python 3.9+, nothing to install, no internet required.
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Read the guide and the 5 steps | open https://linnoff88-dev.github.io/ | ðŸ§  you |
+| 1 | Read the guide and the 5 steps | open https://linnoff88-dev.github.io/arckhe-caminho-seguro/ | ðŸ§  you |
 | 2 | Generate your household plan | `python3 caminho.py` | âš™ï¸ script |
 | 3 | Assemble the 72-hour kit | Step 1 checklist in `meu-plano.md` | ðŸ§  you |
 | 4 | Protect your accounts | Step 3 (two-step verification by app, Registrato) | ðŸ§  you |
 | 5 | Make a plan with your family and print the fridge sheet | Step 4 | ðŸ§  you |
-| 6 | Measure your AI level | Certificate from the [nivel-ia](https://linnoff88-dev.github.io/ kit | âš™ï¸ script / ðŸ¤– Claude Code or Codex |
+| 6 | Measure your AI level | Certificate from the [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ kit | âš™ï¸ script / ðŸ¤– Claude Code or Codex |
 | 7 | Reach 14 days and review every 6 months | Run `python3 caminho.py` again | ðŸ§  you |
 | 8 | Test the kit (for those working with the code) | `python3 -m pytest -q tests` | âš™ï¸ script |
 
 ## Library without internet (choose 1 of 3)
 
-Phone only Â· regular computer Â· powerful computer ([Project NOMAD](https://linnoff88-dev.github.io/ One option per device, each in its own file (in Portuguese): [offline/README.md](offline/README.md).
+Phone only Â· regular computer Â· powerful computer ([Project NOMAD](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ One option per device, each in its own file (in Portuguese): [offline/README.md](offline/README.md).
 
 ## Related kits
 
-- [sobreviver-ia](https://linnoff88-dev.github.io/ â€” Offline Wikipedia and AI, account audit, 90-day plan.
-- [nivel-ia](https://linnoff88-dev.github.io/ â€” A certificate of your AI level.
+- [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ â€” Offline Wikipedia and AI, account audit, 90-day plan.
+- [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ â€” A certificate of your AI level.
 
 This does not replace guidance from your cityâ€™s Civil Defense. It is not financial or medical advice.
 

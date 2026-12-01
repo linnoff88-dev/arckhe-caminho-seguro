@@ -9,7 +9,7 @@ seu computador e funciona sem internet depois de instalado. Tudo se usa pelo nav
 - **Precisa de:** Linux Debian/Ubuntu (Windows sêÂ³ por um caminho da comunidade, pelo WSL2), instalaêÂ§êÂ£o pelo terminal com
   sudo. Sem IA: 2 nêÂºcleos, 4 GB de memêÂ³ria, 5 a 10 GB de disco. Com IA: ~25 GB e o ideal êÂ© Ryzen 7/Core i7, 32 GB de
   memêÂ³ria, placa NVIDIA RTX 3060 ou melhor, 250 GB de SSD. Internet sêÂ³ na instalaêÂ§êÂ£o; sem telemetria.
-- **Guia em portuguêÂªs, inglêÂªs e espanhol** (passo a passo da instalaêÂ§êÂ£o): https://linnoff88-dev.github.io/
+- **Guia em portuguêÂªs, inglêÂªs e espanhol** (passo a passo da instalaêÂ§êÂ£o): https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 - **VêÂ­deo:** https://www.youtube.com/watch?v=0ime1xfLE9M êÂ· vertical: https://youtube.com/shorts/lTPSA4Qej4M
 
 NêÂ£o tem a mêÂ¡quina? A opêÂ§êÂ£o 2 entrega a parte mais importante (Wikipedia e medicina offline) num computador comum.

@@ -15,5 +15,5 @@ empresas, nêÂ£o foram acessados ê¢â¬â o perigo êÂ© o **golp
 - [ ] **Palavra-senha da famêÂ­lia:** se alguêÂ©m pedir dinheiro "do nêÂºmero novo", pergunte a palavra.
 - [ ] Atualize celular e computador; nêÂ£o instale app fora da loja oficial.
 
-Auditoria das suas contas (o que migrar primeiro do SMS): kit [sobreviver-ia](https://linnoff88-dev.github.io/
+Auditoria das suas contas (o que migrar primeiro do SMS): kit [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 `seguranca/auditoria_contas.py`.

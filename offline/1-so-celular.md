@@ -7,7 +7,7 @@ Para quem nêÂ£o tem computador. Tudo grêÂ¡tis; vocêÂª baixa **com
    - se tiver espaêÂ§o, a "nopic" (texto completo, sem fotos) ê¢â¬â **6,6 GB**;
    - medicina (em inglêÂªs, "medicine mini") ê¢â¬â **166 MB**.
 2. **Mapas:** instale o **Organic Maps** (Android e iPhone) e baixe o mapa do seu estado. Funciona com GPS, sem internet.
-3. **IA pequena (opcional):** abra no navegador a pêÂ¡gina https://linnoff88-dev.github.io/ com Wi-Fi,
+3. **IA pequena (opcional):** abra no navegador a pêÂ¡gina https://linnoff88-dev.github.io/arckhe-caminho-seguro/ com Wi-Fi,
    deixe baixar o modelo uma vez; depois ela responde sem internet. Testada no computador simulando um celular,
    ainda nêÂ£o num aparelho real. A IA erra: confira dose de remêÂ©dio e decisêÂ£o de saêÂºde com um profissional.
 4. **Bateria:** sem luz, o celular êÂ© a sua biblioteca ê¢â¬â mantenha o carregador portêÂ¡til carregado (passo 1 do kit).

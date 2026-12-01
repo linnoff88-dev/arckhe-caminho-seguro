@@ -113,7 +113,7 @@ Detalhe em `passos/1b-cozinhar-sem-luz.md`. Manuais oficiais prontos: `MANUAIS.m
 
 ## Trabalho
 
-- [ ] Descobrir o meu nêÂ­vel de IA (certificado grêÂ¡tis): https://linnoff88-dev.github.io/
+- [ ] Descobrir o meu nêÂ­vel de IA (certificado grêÂ¡tis): https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 - [ ] Escolher a prêÂ³xima tarefa do meu trabalho para a IA fazer comigo
 - [ ] Aprender de graêÂ§a no https://ARCKHê AI
 

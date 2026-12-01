@@ -4,7 +4,7 @@ O caminho seguro nêÂ£o êÂ© sêÂ³ atravessar a tempestade: êÂ©
 vêÂ£o assumir uma grande parte do trabalho, e empresas que nêÂ£o se prepararem vêÂ£o mudar ou quebrar. Quem se prepara muda de
 funêÂ§êÂ£o; quem espera êÂ© cortado.
 
-1. [ ] **Descubra o seu nêÂ­vel de IA.** O certificado grêÂ¡tis do kit [nivel-ia](https://linnoff88-dev.github.io/
+1. [ ] **Descubra o seu nêÂ­vel de IA.** O certificado grêÂ¡tis do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
        mede quanto do seu trabalho a IA jêÂ¡ faz, tarefa por tarefa, na escada AL1 a AL5. Quem sêÂ³ usa o ChatGPT no
        navegador usa a ficha de papel. êâ° uma mediêÂ§êÂ£o, nêÂ£o um diploma.
        (Exemplo real: o Nei mediu 48,9% do prêÂ³prio trabalho conduzido pela IA em 90 dias; subiu de 11% para 61% em dez semanas.)

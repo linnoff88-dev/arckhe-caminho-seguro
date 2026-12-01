@@ -2,7 +2,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![caminho-seguro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![caminho-seguro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 
 ## QuêÂ© es
 
@@ -12,7 +12,7 @@ El camino seguro es una guêÂ­a gratis de ARCKHê para que têÂº y tu 
 El camino seguro es un kit gratis de ARCKHê con 5 pasos para afrontar los prêÂ³ximos aêÂ±os de inestabilidad: clima extremo  
 (El NiêÂ±o muy fuerte, inundaciones, tornados, calor), ataques digitales, conflictos y el trabajo cambiando con robots e IA.
 
-ê°Å¸ââ GuêÂ­a: **https://linnoff88-dev.github.io/
+ê°Å¸ââ GuêÂ­a: **https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 
 ê°Å¸Å½Â¬ Video (lives10): https://www.youtube.com/watch?v=Sp28Yi-zKU4 êÂ· Short: https://youtube.com/shorts/JrROTl6skg8
 
@@ -39,7 +39,7 @@ Los mejores manuales oficiales y gratuitos ya disponibles (72 horas, de 10 dê
 ## Tu plan en 1 minuto
 
 ```bash
-git clone https://github.com/linnoff88-dev/caminho-seguro && cd caminho-seguro
+git clone https://github.com/linnoff88-dev/arckhe-caminho-seguro && cd caminho-seguro
 python3 caminho.py            # responde 7 preguntas y guarda meu-plano.md
 ```
 
@@ -54,23 +54,23 @@ Python 3.9+, sin instalar nada y sin internet.
 
 | # | Paso | Comando | QuiêÂ©n |
 |---|---|---|---|
-| 1 | Leer la guêÂ­a y los 5 pasos | abrir https://linnoff88-dev.github.io/ | ê°Å¸Â§Â  têÂº |
+| 1 | Leer la guêÂ­a y los 5 pasos | abrir https://linnoff88-dev.github.io/arckhe-caminho-seguro/ | ê°Å¸Â§Â  têÂº |
 | 2 | Generar el plan de tu casa | `python3 caminho.py` | ê¢Å¡â¢ê¯Â¸Â script |
 | 3 | Preparar el kit de 72 horas | lista de verificaciêÂ³n del paso 1 en `meu-plano.md` | ê°Å¸Â§Â  têÂº |
 | 4 | Proteger las cuentas | paso 3 (verificaciêÂ³n en dos pasos por app, Registrato) | ê°Å¸Â§Â  têÂº |
 | 5 | Acordar un plan con la familia e imprimir la hoja para el refrigerador | paso 4 | ê°Å¸Â§Â  têÂº |
-| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://linnoff88-dev.github.io/ | ê¢Å¡â¢ê¯Â¸Â script / ê°Å¸Â¤â Claude Code o Codex |
+| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ | ê¢Å¡â¢ê¯Â¸Â script / ê°Å¸Â¤â Claude Code o Codex |
 | 7 | Llegar a 14 dêÂ­as y revisar cada 6 meses | `python3 caminho.py` de nuevo | ê°Å¸Â§Â  têÂº |
 | 8 | Probar el kit (para quienes modifican el cêÂ³digo) | `python3 -m pytest -q tests` | ê¢Å¡â¢ê¯Â¸Â script |
 
 ## Biblioteca sin internet (elige 1 de 3)
 
-Solo celular êÂ· computadora sencilla êÂ· computadora potente ([Project NOMAD](https://linnoff88-dev.github.io/ Una opciêÂ³n por aparato, cada una en su archivo (en portuguêÂ©s): [offline/README.md](offline/README.md).
+Solo celular êÂ· computadora sencilla êÂ· computadora potente ([Project NOMAD](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ Una opciêÂ³n por aparato, cada una en su archivo (en portuguêÂ©s): [offline/README.md](offline/README.md).
 
 ## Kits hermanos
 
-- [sobreviver-ia](https://linnoff88-dev.github.io/ ê¢â¬â Wikipedia e IA sin conexiêÂ³n, auditorêÂ­a de las cuentas, plan de 90 dêÂ­as.
-- [nivel-ia](https://linnoff88-dev.github.io/ ê¢â¬â el certificado de tu nivel de IA.
+- [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ ê¢â¬â Wikipedia e IA sin conexiêÂ³n, auditorêÂ­a de las cuentas, plan de 90 dêÂ­as.
+- [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/ ê¢â¬â el certificado de tu nivel de IA.
 
 No sustituye las indicaciones de Defensa Civil de tu ciudad. No es asesoramiento financiero ni mêÂ©dico.
 
