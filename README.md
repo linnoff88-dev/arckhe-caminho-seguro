@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![caminho-seguro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/)
+[![caminho-seguro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/index.html)
 
 ## O que é
 
@@ -64,16 +64,16 @@ Python 3.9+, sem instalar nada, sem internet.
 
 ## Biblioteca sem internet (escolha 1 de 3)
 
-Só celular · computador simples · computador forte ([Project NOMAD](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/)). Uma opção por aparelho, cada uma num arquivo: [offline/README.md](offline/README.md).
+Só celular · computador simples · computador forte ([Project NOMAD](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/index.html)). Uma opção por aparelho, cada uma num arquivo: [offline/README.md](offline/README.md).
 
 ## Kits irmãos
-- [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/) — Wikipedia e IA offline, auditoria das contas, plano de 90 dias.
-- [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/) — o certificado do seu nível de IA.
+- [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/index.html) — Wikipedia e IA offline, auditoria das contas, plano de 90 dias.
+- [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/index.html) — o certificado do seu nível de IA.
 
 Não substitui a orientação da Defesa Civil da sua cidade. Não é conselho financeiro nem médico.
 
 ## Licença
-MIT — veja [LICENSE](LICENSE). Versão 1.0.0. Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-caminho-seguro) — grátis.
+MIT — veja [LICENSE](LICENSE). Versão 1.0.0. Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/index.html) — grátis.
 
 ## Self-learning
 Quando algo der errado, a lição vai no topo do [LESSONS.md](LESSONS.md).
