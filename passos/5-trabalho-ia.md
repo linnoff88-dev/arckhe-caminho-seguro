@@ -9,6 +9,6 @@ funêÂ§êÂ£o; quem espera êÂ© cortado.
        navegador usa a ficha de papel. êâ° uma mediêÂ§êÂ£o, nêÂ£o um diploma.
        (Exemplo real: o Nei mediu 48,9% do prêÂ³prio trabalho conduzido pela IA em 90 dias; subiu de 11% para 61% em dez semanas.)
 2. [ ] **Escreva a sua êÂ¡rea e 3 tarefas que vocêÂª faz toda semana.** Escolha uma para a IA fazer com vocêÂª neste mêÂªs.
-3. [ ] **Aprenda de graêÂ§a** no [ARCKHê AI](https://ARCKHê AI): cursos, projetos e vêÂ­deos abertos.
+3. [ ] **Aprenda de graêÂ§a** no [ARCKHÉ AI](https://ARCKHÉ AI): cursos, projetos e vêÂ­deos abertos.
 4. [ ] **Uma reserva** para atravessar uma troca de emprego, e uma segunda fonte de renda se possêÂ­vel.
 5. [ ] **Repita a mediêÂ§êÂ£o** a cada mêÂªs e veja o seu degrau subir.

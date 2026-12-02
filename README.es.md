@@ -6,10 +6,10 @@
 
 ## QuêÂ© es
 
-El camino seguro es una guêÂ­a gratis de ARCKHê para que têÂº y tu familia atraviesen los prêÂ³ximos aêÂ±os de inestabilidad: inundaciones, tornados y calor con un El NiêÂ±o muy fuerte, apagones, ataques a sistemas y filtraciones de datos, y el trabajo cambiando con robots e inteligencia artificial. Son 5 pasos simples: armar el kit de casa, no depender solo de internet, proteger tus cuentas, cuidar la salud y acordar un plan familiar, y preparar tu trabajo para la IA. Para leerla no necesitas nada. Si quieres, un pequeêÂ±o programa arma el plan de tu casa en un minuto.
+El camino seguro es una guêÂ­a gratis de ARCKHÉ para que têÂº y tu familia atraviesen los prêÂ³ximos aêÂ±os de inestabilidad: inundaciones, tornados y calor con un El NiêÂ±o muy fuerte, apagones, ataques a sistemas y filtraciones de datos, y el trabajo cambiando con robots e inteligencia artificial. Son 5 pasos simples: armar el kit de casa, no depender solo de internet, proteger tus cuentas, cuidar la salud y acordar un plan familiar, y preparar tu trabajo para la IA. Para leerla no necesitas nada. Si quieres, un pequeêÂ±o programa arma el plan de tu casa en un minuto.
 
 **El mundo se detendrêÂ¡ con frecuencia, y quienes se preparen podrêÂ¡n atravesarlo con su familia a salvo.**  
-El camino seguro es un kit gratis de ARCKHê con 5 pasos para afrontar los prêÂ³ximos aêÂ±os de inestabilidad: clima extremo  
+El camino seguro es un kit gratis de ARCKHÉ con 5 pasos para afrontar los prêÂ³ximos aêÂ±os de inestabilidad: clima extremo  
 (El NiêÂ±o muy fuerte, inundaciones, tornados, calor), ataques digitales, conflictos y el trabajo cambiando con robots e IA.
 
 ê°Å¸ââ GuêÂ­a: **https://linnoff88-dev.github.io/arckhe-caminho-seguro/
@@ -32,7 +32,7 @@ El camino seguro es un kit gratis de ARCKHê con 5 pasos para afrontar los pr�
 | 2c. Desplazamiento | Tanque nunca por debajo de la mitad, reserva segura, kit del auto, dos rutas, sin auto | [passos/2c-deslocamento.md](passos/2c-deslocamento.md) |
 | 3. Digital | La estafa despuêÂ©s de la filtraciêÂ³n, verificaciêÂ³n en dos pasos mediante una aplicaciêÂ³n, Registrato | [passos/3-digital.md](passos/3-digital.md) |
 | 4. Salud y personas | Medicamentos de reserva, acuerdo familiar, vecinos, alerta 40199 | [passos/4-saude-e-pessoas.md](passos/4-saude-e-pessoas.md) |
-| 5. Trabajo | Certificado de tu nivel de IA, la prêÂ³xima tarea para la IA, ARCKHê AI gratis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
+| 5. Trabajo | Certificado de tu nivel de IA, la prêÂ³xima tarea para la IA, ARCKHÉ AI gratis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
 
 Los mejores manuales oficiales y gratuitos ya disponibles (72 horas, de 10 dêÂ­as a un mes, sin mêÂ©dico): [MANUAIS.md](MANUAIS.md).
 
@@ -76,7 +76,7 @@ No sustituye las indicaciones de Defensa Civil de tu ciudad. No es asesoramiento
 
 ## Licencia
 
-MIT ê¢â¬â consulta [LICENSE](LICENSE). VersiêÂ³n 1.0.0. Parte del ecosistema [ARCKHê AI](https://ARCKHê AI) ê¢â¬â gratis.
+MIT ê¢â¬â consulta [LICENSE](LICENSE). VersiêÂ³n 1.0.0. Parte del ecosistema [ARCKHÉ AI](https://ARCKHÉ AI) ê¢â¬â gratis.
 
 ## Aprendizaje autêÂ³nomo
 

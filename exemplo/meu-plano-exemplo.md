@@ -115,6 +115,6 @@ Detalhe em `passos/1b-cozinhar-sem-luz.md`. Manuais oficiais prontos: `MANUAIS.m
 
 - [ ] Descobrir o meu nêÂ­vel de IA (certificado grêÂ¡tis): https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 - [ ] Escolher a prêÂ³xima tarefa do meu trabalho para a IA fazer comigo
-- [ ] Aprender de graêÂ§a no https://ARCKHê AI
+- [ ] Aprender de graêÂ§a no https://ARCKHÉ AI
 
-_Kit caminho-seguro (ARCKHê, grêÂ¡tis). NêÂ£o substitui a orientaêÂ§êÂ£o da Defesa Civil da sua cidade._
+_Kit caminho-seguro (ARCKHÉ, grêÂ¡tis). NêÂ£o substitui a orientaêÂ§êÂ£o da Defesa Civil da sua cidade._
