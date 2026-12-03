@@ -76,7 +76,7 @@ No sustituye las indicaciones de Defensa Civil de tu ciudad. No es asesoramiento
 
 ## Licencia
 
-MIT ê¢â¬â consulta [LICENSE](LICENSE). VersiêÂ³n 1.0.0. Parte del ecosistema [ARCKHÉ AI](https://ARCKHÉ AI) ê¢â¬â gratis.
+MIT ê¢â¬â consulta [LICENSE](LICENSE). VersiêÂ³n 1.0.0. Parte del ecosistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) ê¢â¬â gratis.
 
 ## Aprendizaje autêÂ³nomo
 

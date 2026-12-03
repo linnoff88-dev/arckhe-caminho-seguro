@@ -75,7 +75,7 @@ This does not replace guidance from your cityâ€™s Civil Defense. It is not 
 
 ## License
 
-MIT â€” see [LICENSE](LICENSE). Version 1.0.0. Part of the [ARCKHÉ AI](https://ARCKHÉ AI) ecosystem â€” free.
+MIT â€” see [LICENSE](LICENSE). Version 1.0.0. Part of the [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) ecosystem â€” free.
 
 ## Self-learning
 
