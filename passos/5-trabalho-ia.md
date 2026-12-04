@@ -1,14 +1,14 @@
-# Passo 5 ê¢â¬â Trabalho: a migraêÂ§êÂ£o para a IA
+# Passo 5 — Trabalho: a migração para a IA
 
-O caminho seguro nêÂ£o êÂ© sêÂ³ atravessar a tempestade: êÂ© chegar do outro lado com trabalho. RobêÂ´s e inteligêÂªncia artificial
-vêÂ£o assumir uma grande parte do trabalho, e empresas que nêÂ£o se prepararem vêÂ£o mudar ou quebrar. Quem se prepara muda de
-funêÂ§êÂ£o; quem espera êÂ© cortado.
+O caminho seguro não é só atravessar a tempestade: é chegar do outro lado com trabalho. Robôs e inteligência artificial
+vão assumir uma grande parte do trabalho, e empresas que não se prepararem vão mudar ou quebrar. Quem se prepara muda de
+função; quem espera é cortado.
 
-1. [ ] **Descubra o seu nêÂ­vel de IA.** O certificado grêÂ¡tis do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
-       mede quanto do seu trabalho a IA jêÂ¡ faz, tarefa por tarefa, na escada AL1 a AL5. Quem sêÂ³ usa o ChatGPT no
-       navegador usa a ficha de papel. êâ° uma mediêÂ§êÂ£o, nêÂ£o um diploma.
-       (Exemplo real: o Nei mediu 48,9% do prêÂ³prio trabalho conduzido pela IA em 90 dias; subiu de 11% para 61% em dez semanas.)
-2. [ ] **Escreva a sua êÂ¡rea e 3 tarefas que vocêÂª faz toda semana.** Escolha uma para a IA fazer com vocêÂª neste mêÂªs.
-3. [ ] **Aprenda de graêÂ§a** no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): cursos, projetos e vêÂ­deos abertos.
-4. [ ] **Uma reserva** para atravessar uma troca de emprego, e uma segunda fonte de renda se possêÂ­vel.
-5. [ ] **Repita a mediêÂ§êÂ£o** a cada mêÂªs e veja o seu degrau subir.
+1. [ ] **Descubra o seu nível de IA.** O certificado grátis do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
+       mede quanto do seu trabalho a IA já faz, tarefa por tarefa, na escada AL1 a AL5. Quem só usa o ChatGPT no
+       navegador usa a ficha de papel. É uma medição, não um diploma.
+       (Exemplo real: o Nei mediu 48,9% do próprio trabalho conduzido pela IA em 90 dias; subiu de 11% para 61% em dez semanas.)
+2. [ ] **Escreva a sua área e 3 tarefas que você faz toda semana.** Escolha uma para a IA fazer com você neste mês.
+3. [ ] **Aprenda de graça** no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): cursos, projetos e vídeos abertos.
+4. [ ] **Uma reserva** para atravessar uma troca de emprego, e uma segunda fonte de renda se possível.
+5. [ ] **Repita a medição** a cada mês e veja o seu degrau subir.

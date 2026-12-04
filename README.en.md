@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![caminho-seguro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
+[![caminho-seguro](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/
 
 ## What it is
 
