@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![caminho-seguro](guia/assets/banner-es.jpg)](https://inematds.github.io/caminho-seguro/guia/es/)
+[![caminho-seguro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/es/)
 
 ## Qué es
 
@@ -12,7 +12,7 @@ El camino seguro es una guía gratis de ARCKHÉ AI para que tú y tu familia atr
 El camino seguro es un kit gratis de ARCKHÉ AI con 5 pasos para afrontar los próximos años de inestabilidad: clima extremo  
 (El Niño muy fuerte, inundaciones, tornados, calor), ataques digitales, conflictos y el trabajo cambiando con robots e IA.
 
-📖 Guía: **https://inematds.github.io/caminho-seguro/guia/es/**
+📖 Guía: **https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/es/**
 
 🎬 Video (lives10): https://www.youtube.com/watch?v=Sp28Yi-zKU4 · Short: https://youtube.com/shorts/JrROTl6skg8
 
@@ -54,23 +54,23 @@ Python 3.9+, sin instalar nada y sin internet.
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Leer la guía y los 5 pasos | abrir https://inematds.github.io/caminho-seguro/guia/ | 🧠 tú |
+| 1 | Leer la guía y los 5 pasos | abrir https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/ | 🧠 tú |
 | 2 | Generar el plan de tu casa | `python3 caminho.py` | ⚙️ script |
 | 3 | Preparar el kit de 72 horas | lista de verificación del paso 1 en `meu-plano.md` | 🧠 tú |
 | 4 | Proteger las cuentas | paso 3 (verificación en dos pasos por app, Registrato) | 🧠 tú |
 | 5 | Acordar un plan con la familia e imprimir la hoja para el refrigerador | paso 4 | 🧠 tú |
-| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://inematds.github.io/nivel-ia/guia/#certificado) | ⚙️ script / 🤖 Claude Code o Codex |
+| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-nivel-ia/guia/#certificado) | ⚙️ script / 🤖 Claude Code o Codex |
 | 7 | Llegar a 14 días y revisar cada 6 meses | `python3 caminho.py` de nuevo | 🧠 tú |
 | 8 | Probar el kit (para quienes modifican el código) | `python3 -m pytest -q tests` | ⚙️ script |
 
 ## Biblioteca sin internet (elige 1 de 3)
 
-Solo celular · computadora sencilla · computadora potente ([Project NOMAD](https://inematds.github.io/project-nomad/guia/es/)). Una opción por aparato, cada una en su archivo (en portugués): [offline/README.md](offline/README.md).
+Solo celular · computadora sencilla · computadora potente ([Project NOMAD](https://linnoff88-dev.github.io/arckhe-project-nomad/guia/es/)). Una opción por aparato, cada una en su archivo (en portugués): [offline/README.md](offline/README.md).
 
 ## Kits hermanos
 
-- [sobreviver-ia](https://inematds.github.io/sobreviver-ia/guia/) — Wikipedia e IA sin conexión, auditoría de las cuentas, plan de 90 días.
-- [nivel-ia](https://inematds.github.io/nivel-ia/guia/) — el certificado de tu nivel de IA.
+- [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/) — Wikipedia e IA sin conexión, auditoría de las cuentas, plan de 90 días.
+- [nivel-ia](https://linnoff88-dev.github.io/arckhe-nivel-ia/guia/) — el certificado de tu nivel de IA.
 
 No sustituye las indicaciones de Defensa Civil de tu ciudad. No es asesoramiento financiero ni médico.
 
