@@ -59,7 +59,7 @@ Python 3.9+, sin instalar nada y sin internet.
 | 3 | Preparar el kit de 72 horas | lista de verificación del paso 1 en `meu-plano.md` | 🧠 tú |
 | 4 | Proteger las cuentas | paso 3 (verificación en dos pasos por app, Registrato) | 🧠 tú |
 | 5 | Acordar un plan con la familia e imprimir la hoja para el refrigerador | paso 4 | 🧠 tú |
-| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-nivel-ia/guia/#certificado) | ⚙️ script / 🤖 Claude Code o Codex |
+| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-nivel-ia/guia/#certificado/) | ⚙️ script / 🤖 Claude Code o Codex |
 | 7 | Llegar a 14 días y revisar cada 6 meses | `python3 caminho.py` de nuevo | 🧠 tú |
 | 8 | Probar el kit (para quienes modifican el código) | `python3 -m pytest -q tests` | ⚙️ script |
 
@@ -76,7 +76,7 @@ No sustituye las indicaciones de Defensa Civil de tu ciudad. No es asesoramiento
 
 ## Licencia
 
-MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-caminho-seguro) — gratis.
+MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-caminho-seguro/) — gratis.
 
 ## Aprendizaje autónomo
 

@@ -31,7 +31,7 @@ O caminho seguro é um kit grátis do ARCKHÉ AI com 5 passos para atravessar os
 | 2c. Deslocamento | Tanque nunca abaixo da metade, reserva com segurança, kit do carro, duas rotas, sem carro | [passos/2c-deslocamento.md](passos/2c-deslocamento.md) |
 | 3. Digital | O golpe depois do vazamento, verificação em duas etapas por aplicativo, Registrato | [passos/3-digital.md](passos/3-digital.md) |
 | 4. Saúde e pessoas | Remédios com folga, combinado da família, vizinhos, alerta 40199 | [passos/4-saude-e-pessoas.md](passos/4-saude-e-pessoas.md) |
-| 5. Trabalho | Certificado do seu nível de IA, a próxima tarefa para a IA, https://linnoff88-dev.github.io/arckhe-caminho-seguro grátis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
+| 5. Trabalho | Certificado do seu nível de IA, a próxima tarefa para a IA, https://linnoff88-dev.github.io/arckhe-caminho-seguro/ grátis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
 
 Os melhores manuais oficiais e grátis já prontos (72 horas, 10 dias a um mês, sem médico): [MANUAIS.md](MANUAIS.md).
 
@@ -58,7 +58,7 @@ Python 3.9+, sem instalar nada, sem internet.
 | 3 | Montar o kit de 72 horas | checklist do passo 1 no `meu-plano.md` | 🧠 você |
 | 4 | Proteger as contas | passo 3 (duas etapas por app, Registrato) | 🧠 você |
 | 5 | Combinar com a família e imprimir a folha da geladeira | passo 4 | 🧠 você |
-| 6 | Medir o seu nível de IA | certificado do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/#certificado) | ⚙️ script / 🤖 Claude Code ou Codex |
+| 6 | Medir o seu nível de IA | certificado do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/#certificado/) | ⚙️ script / 🤖 Claude Code ou Codex |
 | 7 | Chegar a 14 dias e revisar a cada 6 meses | `python3 caminho.py` de novo | 🧠 você |
 | 8 | Testar o kit (para quem mexe no código) | `python3 -m pytest -q tests` | ⚙️ script |
 
