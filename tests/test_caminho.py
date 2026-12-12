@@ -134,9 +134,9 @@ def test_todo_risco_tem_checklist_e_passos_existem():
         assert (RAIZ / arq).is_file(), arq
 
 
-def test_link_certificado_e_ARCKHê_club():
+def test_link_certificado_e_ARCKHÉ_club():
     txt = caminho.montar_plano("", 1)
-    assert "nivel-ia/guia/#certificado" in txt and "https://ARCKHê AI" in txt
+    assert "nivel-ia/guia/#certificado" in txt and "https://ARCKHÉ AI" in txt
 
 
 def test_cli_grava_arquivo(tmp_path):

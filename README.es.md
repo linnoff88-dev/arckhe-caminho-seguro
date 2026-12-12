@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![caminho-seguro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/es/)
+[![caminho-seguro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/es/)
 
 ## Qué es
 
@@ -32,14 +32,14 @@ El camino seguro es un kit gratis de ARCKHÉ AI con 5 pasos para afrontar los pr
 | 2c. Desplazamiento | Tanque nunca por debajo de la mitad, reserva segura, kit del auto, dos rutas, sin auto | [passos/2c-deslocamento.md](passos/2c-deslocamento.md) |
 | 3. Digital | La estafa después de la filtración, verificación en dos pasos mediante una aplicación, Registrato | [passos/3-digital.md](passos/3-digital.md) |
 | 4. Salud y personas | Medicamentos de reserva, acuerdo familiar, vecinos, alerta 40199 | [passos/4-saude-e-pessoas.md](passos/4-saude-e-pessoas.md) |
-| 5. Trabajo | Certificado de tu nivel de IA, la próxima tarea para la IA, linnoff88-dev.github.io/arckhe-caminho-seguro gratis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
+| 5. Trabajo | Certificado de tu nivel de IA, la próxima tarea para la IA, https://linnoff88-dev.github.io/arckhe-caminho-seguro/arckhe-caminho-seguro gratis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
 
 Los mejores manuales oficiales y gratuitos ya disponibles (72 horas, de 10 días a un mes, sin médico): [MANUAIS.md](MANUAIS.md).
 
 ## Tu plan en 1 minuto
 
 ```bash
-git clone https://github.com/inematds/caminho-seguro && cd caminho-seguro
+git clone https://github.com/linnoff88-dev/arckhe-caminho-seguro && cd caminho-seguro
 python3 caminho.py            # responde 7 preguntas y guarda meu-plano.md
 ```
 
@@ -59,24 +59,24 @@ Python 3.9+, sin instalar nada y sin internet.
 | 3 | Preparar el kit de 72 horas | lista de verificación del paso 1 en `meu-plano.md` | 🧠 tú |
 | 4 | Proteger las cuentas | paso 3 (verificación en dos pasos por app, Registrato) | 🧠 tú |
 | 5 | Acordar un plan con la familia e imprimir la hoja para el refrigerador | paso 4 | 🧠 tú |
-| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-nivel-ia/guia/#certificado/) | ⚙️ script / 🤖 Claude Code o Codex |
+| 6 | Medir tu nivel de IA | certificado del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/#certificado/) | ⚙️ script / 🤖 Claude Code o Codex |
 | 7 | Llegar a 14 días y revisar cada 6 meses | `python3 caminho.py` de nuevo | 🧠 tú |
 | 8 | Probar el kit (para quienes modifican el código) | `python3 -m pytest -q tests` | ⚙️ script |
 
 ## Biblioteca sin internet (elige 1 de 3)
 
-Solo celular · computadora sencilla · computadora potente ([Project NOMAD](https://linnoff88-dev.github.io/arckhe-project-nomad/guia/es/)). Una opción por aparato, cada una en su archivo (en portugués): [offline/README.md](offline/README.md).
+Solo celular · computadora sencilla · computadora potente ([Project NOMAD](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/es/)). Una opción por aparato, cada una en su archivo (en portugués): [offline/README.md](offline/README.md).
 
 ## Kits hermanos
 
-- [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/) — Wikipedia e IA sin conexión, auditoría de las cuentas, plan de 90 días.
-- [nivel-ia](https://linnoff88-dev.github.io/arckhe-nivel-ia/guia/) — el certificado de tu nivel de IA.
+- [sobreviver-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/) — Wikipedia e IA sin conexión, auditoría de las cuentas, plan de 90 días.
+- [nivel-ia](https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/) — el certificado de tu nivel de IA.
 
 No sustituye las indicaciones de Defensa Civil de tu ciudad. No es asesoramiento financiero ni médico.
 
 ## Licencia
 
-MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-caminho-seguro/) — gratis.
+MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-caminho-seguro/) — gratis.
 
 ## Aprendizaje autónomo
 

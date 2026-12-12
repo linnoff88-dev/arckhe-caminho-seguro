@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""caminho.py — monta o SEU plano do caminho seguro (kit grátis ARCKHê).
+"""caminho.py — monta o SEU plano do caminho seguro (kit grátis ARCKHÉ).
 
 Responde perguntas simples (ou recebe por opções) e grava um plano em Markdown, com
 quantidades para 72 horas e para 14 dias, os 5 passos e os checklists dos riscos da sua região.
@@ -311,8 +311,8 @@ def montar_plano(nome: str, pessoas: int, criancas: int = 0, idosos: int = 0, pe
           "## Trabalho", "",
           "- [ ] Descobrir o meu nível de IA (certificado grátis): https://linnoff88-dev.github.io/arckhe-caminho-seguro/
           "- [ ] Escolher a próxima tarefa do meu trabalho para a IA fazer comigo",
-          "- [ ] Aprender de graça no https://ARCKHê AI", "",
-          "_Kit caminho-seguro (ARCKHê, grátis). Não substitui a orientação da Defesa Civil da sua cidade._", ""]
+          "- [ ] Aprender de graça no https://ARCKHÉ AI", "",
+          "_Kit caminho-seguro (ARCKHÉ, grátis). Não substitui a orientação da Defesa Civil da sua cidade._", ""]
     return "\n".join(L)
 
 

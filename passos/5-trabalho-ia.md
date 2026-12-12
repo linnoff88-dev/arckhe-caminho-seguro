@@ -9,6 +9,6 @@ função; quem espera é cortado.
        navegador usa a ficha de papel. É uma medição, não um diploma.
        (Exemplo real: o Nei mediu 48,9% do próprio trabalho conduzido pela IA em 90 dias; subiu de 11% para 61% em dez semanas.)
 2. [ ] **Escreva a sua área e 3 tarefas que você faz toda semana.** Escolha uma para a IA fazer com você neste mês.
-3. [ ] **Aprenda de graça** no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): cursos, projetos e vídeos abertos.
+3. [ ] **Aprenda de graça** no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-caminho-seguro/arckhe-ai/): cursos, projetos e vídeos abertos.
 4. [ ] **Uma reserva** para atravessar uma troca de emprego, e uma segunda fonte de renda se possível.
 5. [ ] **Repita a medição** a cada mês e veja o seu degrau subir.
