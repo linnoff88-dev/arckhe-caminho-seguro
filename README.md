@@ -31,7 +31,7 @@ O caminho seguro é um kit grátis do ARCKHÉ AI com 5 passos para atravessar os
 | 2c. Deslocamento | Tanque nunca abaixo da metade, reserva com segurança, kit do carro, duas rotas, sem carro | [passos/2c-deslocamento.md](passos/2c-deslocamento.md) |
 | 3. Digital | O golpe depois do vazamento, verificação em duas etapas por aplicativo, Registrato | [passos/3-digital.md](passos/3-digital.md) |
 | 4. Saúde e pessoas | Remédios com folga, combinado da família, vizinhos, alerta 40199 | [passos/4-saude-e-pessoas.md](passos/4-saude-e-pessoas.md) |
-| 5. Trabalho | Certificado do seu nível de IA, a próxima tarefa para a IA, https://linnoff88-dev.github.io/arckhe-caminho-seguro/ grátis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
+| 5. Trabalho | Certificado do seu nível de IA, a próxima tarefa para a IA, https://linnoff88-dev.github.io/arckhe-caminho-seguro/guia/ grátis | [passos/5-trabalho-ia.md](passos/5-trabalho-ia.md) |
 
 Os melhores manuais oficiais e grátis já prontos (72 horas, 10 dias a um mês, sem médico): [MANUAIS.md](MANUAIS.md).
 
